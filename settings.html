@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Settings - Weekly Habit Tracker</title>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/theme-light.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="container flex justify-between items-center">
+            <a href="index.html" class="text-xl font-bold text-primary">HabitTracker</a>
+            <div class="nav-links">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="dashboard.html" class="nav-link">Tracker</a>
+                <a href="analytics.html" class="nav-link">Analytics</a>
+                <a href="settings.html" class="nav-link active">Settings</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container mt-4">
+        <h1 class="text-2xl mb-4">Settings & Tasks</h1>
+
+        <div class="grid-cols-2 flex gap-4" style="flex-wrap: wrap;">
+
+            <!-- Task List Section -->
+            <section class="card" style="flex: 1; min-width: 300px;">
+                <h2 class="text-xl mb-4">Your Tasks</h2>
+                <ul id="task-list">
+                    <!-- Tasks will be injected here -->
+                </ul>
+            </section>
+
+            <!-- Add Task Section -->
+            <section class="card" style="flex: 1; min-width: 300px; height: fit-content;">
+                <h2 class="text-xl mb-4">Add New Task</h2>
+                <form id="add-task-form">
+                    <div class="form-group">
+                        <label for="task-name" class="form-label">Task Name</label>
+                        <input type="text" id="task-name" class="form-input" placeholder="e.g., Reading, Coding, Gym"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="task-color" class="form-label">Color Tag</label>
+                        <input type="color" id="task-color" class="form-input" value="#5a8dee"
+                            style="height: 50px; cursor: pointer;">
+                    </div>
+
+                    <button type="submit" class="btn btn-primary w-full">Add Task</button>
+                </form>
+            </section>
+
+        </div>
+
+        <section class="card mt-4">
+            <h2 class="text-xl mb-2">About Completion Rates</h2>
+            <p class="text-muted">
+                Your completion rate is calculated based on the number of hours you mark as "Completed" versus the total
+                hours you scheduled for a task.
+                <br><br>
+                <span class="text-success font-bold">≥ 80%</span>: Usually Performed (Great habit!)<br>
+                <span class="text-danger font-bold">≤ 30%</span>: Usually Skipped (Needs attention)
+            </p>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>Local-only, no cloud, data stays in your browser.</p>
+    </footer>
+
+    <script type="module" src="js/tasks.js"></script>
+</body>
+
+</html>

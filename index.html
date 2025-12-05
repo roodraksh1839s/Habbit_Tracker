@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weekly Habit & Hourly Task Tracker</title>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/theme-light.css">
+    <style>
+        .hero {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 80vh;
+            text-align: center;
+            padding: 2rem;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            color: var(--primary-color);
+        }
+
+        .hero p {
+            font-size: 1.25rem;
+            color: var(--text-muted);
+            max-width: 600px;
+            margin-bottom: 2rem;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            max-width: 900px;
+            width: 100%;
+            margin-bottom: 3rem;
+        }
+
+        .feature-card {
+            background: white;
+            padding: 1.5rem;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .feature-icon {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            display: block;
+        }
+    </style>
+</head>
+
+<body>
+
+    <main class="container hero">
+        <h1>Weekly Habit Tracker</h1>
+        <p>
+            Take control of your time. Track your daily activities hour-by-hour, build better habits, and visualize your
+            progress with beautiful analytics.
+        </p>
+
+        <div class="features">
+            <div class="feature-card">
+                <span class="feature-icon">📅</span>
+                <h3 class="text-xl mb-2">Weekly Grid</h3>
+                <p class="text-muted">Log tasks for every hour of the day. See your entire week at a glance.</p>
+            </div>
+
+            <div class="feature-card">
+                <span class="feature-icon">📊</span>
+                <h3 class="text-xl mb-2">Analytics</h3>
+                <p class="text-muted">Visualize your time distribution and identify usually skipped tasks.</p>
+            </div>
+
+            <div class="feature-card">
+                <span class="feature-icon">🔒</span>
+                <h3 class="text-xl mb-2">Private & Local</h3>
+                <p class="text-muted">Your data never leaves your browser. No login, no cloud, 100% private.</p>
+            </div>
+        </div>
+
+        <a href="dashboard.html" class="btn btn-primary text-2xl" style="padding: 1rem 3rem;">Go to Dashboard</a>
+    </main>
+
+    <footer class="footer">
+        <p>Local-only, no cloud, data stays in your browser.</p>
+    </footer>
+
+</body>
+
+</html>

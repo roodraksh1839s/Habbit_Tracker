@@ -1,0 +1,32 @@
+:root {
+    /* Colors - Peaceful Light Theme */
+    --bg-color: #f8f9fa;
+    --card-bg: #ffffff;
+    --text-color: #2d3748;
+    --text-muted: #718096;
+    --border-color: #e2e8f0;
+
+    /* Accents */
+    --primary-color: #5a8dee;
+    /* Soft Blue */
+    --primary-hover: #4a7bd9;
+    --secondary-bg: #edf2f7;
+
+    --success-color: #48bb78;
+    /* Soft Green */
+    --danger-color: #f56565;
+    /* Soft Red */
+    --danger-hover: #e53e3e;
+
+    /* Shadows & Radius */
+    --shadow-sm: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
+    --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    --radius: 0.5rem;
+
+    /* Chart Colors (Defaults) */
+    --chart-color-1: #63b3ed;
+    --chart-color-2: #68d391;
+    --chart-color-3: #f6ad55;
+    --chart-color-4: #fc8181;
+    --chart-color-5: #b794f4;
+}
